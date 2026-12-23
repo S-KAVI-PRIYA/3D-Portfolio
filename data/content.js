@@ -1,5 +1,4 @@
-
-const html = {
+export const html = {
   "skills": `
     <div class="head"><p class="eyebrow">Skills</p><h2>Tools I use <span class="grad">every day</span></h2><p class="sub">I'm open to web development jobs, internships and freelance projects.</p></div>
     <div class="grid3">
